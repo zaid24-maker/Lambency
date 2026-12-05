@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Lambency in Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "file": "${workspaceFolder}/lambency/index.html",
+      "webRoot": "${workspaceFolder}/lambency"
+    }
+  ]
+}
